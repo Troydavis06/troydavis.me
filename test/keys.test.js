@@ -56,7 +56,7 @@ const aboutSec = El('section', 'about', { 'data-nav': '', 'data-label': 'about' 
 const cards = ['w1', 'w2', 'w3'].map(n => El('article', '', { 'data-nav': '', 'data-label': n, 'data-nav-href': 'https://x/' + n }));
 const navItems = [heroSec, aboutSec].concat(cards);
 const sections = {};
-['top', 'about', 'work', 'log', 'contact', 'end'].forEach(id => { sections[id] = El('section', id, {}); });
+['top', 'about', 'log', 'work', 'contact', 'end'].forEach(id => { sections[id] = El('section', id, {}); });
 const byId = Object.assign({}, sections, {
   'theme-btn': El('button', 'theme-btn', {}),
   'theme-icon': El('span', 'theme-icon', {}),
@@ -114,7 +114,7 @@ const check = (name, cond, detail) => {
 };
 
 console.log('\n-- section jump mapping (1-4) --');
-[['1', 'about'], ['2', 'work'], ['3', 'log'], ['4', 'contact']].forEach(([k, want]) => {
+[['1', 'about'], ['2', 'log'], ['3', 'work'], ['4', 'contact']].forEach(([k, want]) => {
   LOG.length = 0; fire({ key: k });
   check('key "' + k + '" jumps to #' + want, LOG.some(l => l.indexOf(want) >= 0), LOG.join(','));
 });
@@ -251,7 +251,7 @@ const names = () => menu.children.map(li => li.firstChild.textContent);
 
 type('cd ');
 check('typing "cd " opens the menu', menu.getAttribute('data-open') !== null);
-check('menu lists every cd target', names().join(',') === 'about,work,log,contact,~', names().join(','));
+check('menu lists every cd target', names().join(',') === 'about,log,work,contact,~', names().join(','));
 check('aria-expanded is true', inp.getAttribute('aria-expanded') === 'true');
 
 type('cd w');
@@ -284,10 +284,10 @@ check('ArrowUp from the top wraps to the end', menu.children[menu.children.lengt
 
 console.log('\n-- accepting from the menu --');
 type('cd ');
-inpKey({ key: 'ArrowDown' }); inpKey({ key: 'ArrowDown' });   // -> work
+inpKey({ key: 'ArrowDown' }); inpKey({ key: 'ArrowDown' });   // -> log
 LOG.length = 0;
 inpKey({ key: 'Enter' });
-check('Enter on "work" runs cd work', LOG.some(l => l.indexOf('work') >= 0), LOG.join(','));
+check('Enter on "log" runs cd log', LOG.some(l => l.indexOf('log') >= 0), LOG.join(','));
 check('input is cleared after accepting', inp.value === '');
 check('menu closed after accepting', menu.getAttribute('data-open') === null);
 

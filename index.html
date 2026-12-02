@@ -53,8 +53,8 @@
   <span class="topbar__path" id="path">~/</span>
   <nav class="topbar__nav" aria-label="Sections">
     <a href="#about">about</a>
-    <a href="#work">work</a>
     <a href="#log">log</a>
+    <a href="#work">work</a>
     <a href="#contact">contact</a>
   </nav>
   <button class="topbar__theme" id="theme-btn" type="button">
@@ -102,9 +102,49 @@
     </div>
   </section>
 
+  <!-- ===================== LOG ===================== -->
+  <section id="log" class="wrap section" aria-labelledby="log-h">
+    <h2 class="section__title" id="log-h"><span class="section__num">02</span> log</h2>
+
+    <ol class="log">
+      <li class="log__row" data-current data-nav tabindex="-1">
+        <span class="log__period">2026 summer + 2026 fall</span>
+        <span class="log__role">Software Engineer Intern</span>
+        <span class="log__org">Hewlett Packard Enterprise</span>
+        <p class="log__note">Building agentic workflow for vulnerability detection and remediation.</p>
+      </li>
+      <!-- hidden:
+      <li class="log__row" data-current data-nav tabindex="-1">
+        <span class="log__period">2026 summer</span>
+        <span class="log__role">Competitive Programming Exam Author</span>
+        <span class="log__org">A+ Computer Science</span>
+        <p class="log__note">Writing UIL style programming and written exams.</p>
+      </li>
+      -->
+      <li class="log__row" data-nav tabindex="-1">
+        <span class="log__period">2025 summer</span>
+        <span class="log__role">Software Engineer Intern</span>
+        <span class="log__org">Hewlett Packard Enterprise</span>
+        <p class="log__note">Built tooling to automate compliance workflow analysis and generate ML-based control group descriptions at scale.</p>
+      </li>
+      <li class="log__row" data-nav tabindex="-1">
+        <span class="log__period">2025 spring</span>
+        <span class="log__role">Software Engineer Intern</span>
+        <span class="log__org">Infinitaz</span>
+        <p class="log__note">Built .NET services integrating Azure OpenAI and local models, and automated analytics workflows across distributed VMs.</p>
+      </li>
+      <li class="log__row" data-nav tabindex="-1">
+        <span class="log__period">2024 summer</span>
+        <span class="log__role">Undergraduate Researcher</span>
+        <span class="log__org">UT Dallas</span>
+        <p class="log__note">Researched deep learning for code analysis — RNN-based classification models and adversarial robustness on code representations.</p>
+      </li>
+    </ol>
+  </section>
+
   <!-- ===================== WORK ===================== -->
   <section id="work" class="wrap section" aria-labelledby="work-h">
-    <h2 class="section__title" id="work-h"><span class="section__num">02</span> work</h2>
+    <h2 class="section__title" id="work-h"><span class="section__num">03</span> work</h2>
 
     <div class="work-list">
 
@@ -207,44 +247,6 @@
     </div>
   </section>
 
-  <!-- ===================== LOG ===================== -->
-  <section id="log" class="wrap section" aria-labelledby="log-h">
-    <h2 class="section__title" id="log-h"><span class="section__num">03</span> log</h2>
-
-    <ol class="log">
-      <li class="log__row" data-current data-nav tabindex="-1">
-        <span class="log__period">2026 summer + 2026 fall</span>
-        <span class="log__role">Software Engineer Intern</span>
-        <span class="log__org">Hewlett Packard Enterprise</span>
-        <p class="log__note">Building agentic workflow for vulnerability detection and remediation.</p>
-      </li>
-      <li class="log__row" data-current data-nav tabindex="-1">
-        <span class="log__period">2026 summer</span>
-        <span class="log__role">Competitive Programming Exam Author</span>
-        <span class="log__org">A+ Computer Science</span>
-        <p class="log__note">Writing UIL style programming and written exams.</p>
-      </li>
-      <li class="log__row" data-nav tabindex="-1">
-        <span class="log__period">2025 summer</span>
-        <span class="log__role">Software Engineer Intern</span>
-        <span class="log__org">Hewlett Packard Enterprise</span>
-        <p class="log__note">Built tooling to automate compliance workflow analysis and generate ML-based control group descriptions at scale.</p>
-      </li>
-      <li class="log__row" data-nav tabindex="-1">
-        <span class="log__period">2025 spring</span>
-        <span class="log__role">Software Engineer Intern</span>
-        <span class="log__org">Infinitaz</span>
-        <p class="log__note">Built .NET services integrating Azure OpenAI and local models, and automated analytics workflows across distributed VMs.</p>
-      </li>
-      <li class="log__row" data-nav tabindex="-1">
-        <span class="log__period">2024 summer</span>
-        <span class="log__role">Undergraduate Researcher</span>
-        <span class="log__org">UT Dallas</span>
-        <p class="log__note">Researched deep learning for code analysis — RNN-based classification models and adversarial robustness on code representations.</p>
-      </li>
-    </ol>
-  </section>
-
   <!-- ===================== CONTACT ===================== -->
   <section id="contact" class="wrap section" data-nav tabindex="-1" aria-labelledby="contact-h">
     <h2 class="section__title" id="contact-h"><span class="section__num">04</span> contact</h2>
@@ -317,7 +319,7 @@
   <h2 id="help-cmd-h">commands</h2>
   <dl class="help__keys">
     <dt>:</dt>            <dd>focus the prompt</dd>
-    <dt>cd &lt;name&gt;</dt><dd>go to a section &mdash; about, work, log, contact, ~</dd>
+    <dt>cd &lt;name&gt;</dt><dd>go to a section &mdash; about, log, work, contact, ~</dd>
     <dt>open &lt;name&gt;</dt><dd>open a project &mdash; clara, linkswipe, instacleanser</dd><!-- waypoint: hidden -->
     <dt>ls</dt>           <dd>list what you can cd into</dd>
     <dt>theme</dt>        <dd>toggle, or theme light / theme dark</dd>

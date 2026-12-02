@@ -83,8 +83,8 @@
   var statusEl = document.getElementById('status-path');
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.topbar__nav a'));
 
-  var SECTIONS = ['top', 'about', 'work', 'log', 'contact'];
-  var PATHS = { top: '~/', about: '~/about', work: '~/work', log: '~/log', contact: '~/contact' };
+  var SECTIONS = ['top', 'about', 'log', 'work', 'contact'];
+  var PATHS = { top: '~/', about: '~/about', log: '~/log', work: '~/work', contact: '~/contact' };
 
   var sectionEls = SECTIONS
     .map(function (id) { return document.getElementById(id); })
@@ -393,9 +393,9 @@
 
   var DESTS = {
     '~': 'top', '/': 'top', '..': 'top', 'top': 'top', 'home': 'top',
-    'about': 'about', 'work': 'work', 'log': 'log', 'contact': 'contact'
+    'about': 'about', 'log': 'log', 'work': 'work', 'contact': 'contact'
   };
-  var DEST_NAMES = ['about', 'work', 'log', 'contact', '~'];
+  var DEST_NAMES = ['about', 'log', 'work', 'contact', '~'];
 
   var PROJECTS = {
     // waypoint: 'https://github.com/Troydavis06',  // hidden until public release

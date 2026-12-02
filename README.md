@@ -50,7 +50,7 @@ node test/keys.test.js          # behaviour tests, zero dependencies
 
 | Key | Action | | Command | Action |
 | --- | --- | --- | --- | --- |
-| `j` / `k` | move down / up | | `cd <section>` | go to about, work, log, contact, `~` |
+| `j` / `k` | move down / up | | `cd <section>` | go to about, log, work, contact, `~` |
 | `enter` | open selected | | `open <project>` | open a project |
 | `g` / `G` | top / bottom | | `ls` | list what you can `cd` into |
 | `1` – `4` | jump to section | | `theme [light\|dark]` | toggle or set the theme |
