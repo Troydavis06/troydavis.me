@@ -398,7 +398,7 @@
   var DEST_NAMES = ['about', 'work', 'log', 'contact', '~'];
 
   var PROJECTS = {
-    waypoint: 'https://github.com/Troydavis06',
+    // waypoint: 'https://github.com/Troydavis06',  // hidden until public release
     clara: 'https://claragot.us/',
     linkswipe: 'https://github.com/Troydavis06/LinkSwipe',
     instacleanser: 'https://troydavis.me/instacleanser/'

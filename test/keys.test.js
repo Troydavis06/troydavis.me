@@ -224,8 +224,11 @@ check('ambiguous "c" -> prefix kept, candidates shown in the menu',
 inp.value = 'cd wo'; inpKey({ key: 'Tab' });
 check('exact single completion closes the menu (arrows stay with history)',
       inp.value === 'cd work' && byId['cmd-menu'].getAttribute('data-open') === null);
-inp.value = 'open way'; inpKey({ key: 'Tab' });
-check('"open way" + Tab -> "open waypoint"', inp.value === 'open waypoint', inp.value);
+// waypoint hidden until public release:
+// inp.value = 'open way'; inpKey({ key: 'Tab' });
+// check('"open way" + Tab -> "open waypoint"', inp.value === 'open waypoint', inp.value);
+inp.value = 'open cl'; inpKey({ key: 'Tab' });
+check('"open cl" + Tab -> "open clara"', inp.value === 'open clara', inp.value);
 
 console.log('\n-- history + escape --');
 inp.value = ''; inpKey({ key: 'ArrowUp' });
@@ -258,7 +261,7 @@ type('c');
 check('verb position lists cd + clear', names().join(',') === 'cd,clear', names().join(','));
 
 type('open ');
-check('"open " lists projects', names().join(',') === 'waypoint,clara,linkswipe,instacleanser', names().join(','));
+check('"open " lists projects', names().join(',') === 'clara,linkswipe,instacleanser', names().join(','));
 
 type('');
 check('empty input closes the menu', menu.getAttribute('data-open') === null);
